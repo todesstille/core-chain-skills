@@ -14,7 +14,7 @@ This document maps the source material in `docs/source/AGENTS.source.md` to the 
 ### `# Project context`
 
 - Mapped to `core-contract-authoring` for chain-specific contract assumptions.
-- Mapped to `spart-build-test-deploy` for `spark build` and `spark test`.
+- Mapped to `spark-build-test-deploy` for `spark build` and `spark test`.
 
 ### `## 1) Blockchain Parameters (Project-Independent)`
 
@@ -32,20 +32,20 @@ This document maps the source material in `docs/source/AGENTS.source.md` to the 
   - `.agents/skills/core-openzeppelin-usage/references/porting-checklist.md`
 - Reused in condensed review form in `review-evm-port-to-core`.
 
-### `## 3) Foxar / Spart Tooling (Project-Independent)`
+### `## 3) Foxar / Spark Tooling (Project-Independent)`
 
-- Mapped to `spart-build-test-deploy`.
+- Mapped to `spark-build-test-deploy`.
 - Split into:
-  - `.agents/skills/spart-build-test-deploy/references/tooling-reference.md`
-  - `.agents/skills/spart-build-test-deploy/references/deployment-checklist.md`
+  - `.agents/skills/spark-build-test-deploy/references/tooling-reference.md`
+  - `.agents/skills/spark-build-test-deploy/references/deployment-checklist.md`
 - Repeated deterministic command flows were promoted into:
-  - `.agents/skills/spart-build-test-deploy/scripts/spark-create-with-energy.sh`
-  - `.agents/skills/spart-build-test-deploy/scripts/spark-broadcast-script.sh`
+  - `.agents/skills/spark-build-test-deploy/scripts/spark-create-with-energy.sh`
+  - `.agents/skills/spark-build-test-deploy/scripts/spark-broadcast-script.sh`
 - Tooling deltas also feed the review checklist in `review-evm-port-to-core`.
 
 ## Why the split looks this way
 
 - `core-contract-authoring` owns contract semantics and chain model assumptions.
 - `core-openzeppelin-usage` owns naming, zero-address policy, selectors, and upgradeability compatibility.
-- `spart-build-test-deploy` owns command workflows and environment selection.
+- `spark-build-test-deploy` owns command workflows and environment selection.
 - `review-evm-port-to-core` owns review-only port auditing across the other three domains.

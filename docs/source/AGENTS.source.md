@@ -28,7 +28,7 @@ A skill is a set of local instructions to follow that is stored in a `SKILL.md` 
 # Project context
 
 This repo is for smart contracts on a custom Core-like blockchain using the Ylem compiler.
-Use the custom framework `spart` (a clone of Foundry/Forge). Build with `spark build`, and run tests with `spark test`.
+Use the custom framework `spark` (a clone of Foundry/Forge). Build with `spark build`, and run tests with `spark test`.
 
 ## 1) Blockchain Parameters (Project-Independent)
 
@@ -85,7 +85,7 @@ Common selector differences (SHA3-256 based):
 - ERC1271 `isValidSignature(bytes32,bytes)` selector: `0x95f9a59b`
 - ERC165 `supportsInterface(bytes4)` selector: `0x80ada41b`
 
-## 3) Foxar / Spart Tooling (Project-Independent)
+## 3) Foxar / Spark Tooling (Project-Independent)
 
 Tooling mapping:
 - `forge` -> `spark`

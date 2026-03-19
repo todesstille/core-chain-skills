@@ -14,7 +14,7 @@ Use this skill when writing or editing contract code that must follow Core compi
 
 Use this skill when adapting OpenZeppelin-based contracts, upgradeable patterns, selectors, slot constants, token-standard names, or zero-address handling.
 
-### `spart-build-test-deploy`
+### `spark-build-test-deploy`
 
 Use this skill when building, testing, simulating, funding Devin accounts, or deploying with `spark` and `probe`.
 
@@ -30,7 +30,7 @@ Use explicit invocation when you want deterministic routing. Example prompts:
 
 - `Use the core-contract-authoring skill to write a permit-style verifier for this Core-like chain.`
 - `Use the core-openzeppelin-usage skill to adapt this ERC721Upgradeable contract to Core naming and selectors.`
-- `Use the spart-build-test-deploy skill to build, test, and prepare a Devin deployment command.`
+- `Use the spark-build-test-deploy skill to build, test, and prepare a Devin deployment command.`
 - `Use the review-evm-port-to-core skill to review this Ethereum-to-Core migration.`
 
 ## How To Test The Skills
@@ -65,12 +65,12 @@ Expected behavior:
 - The response should use the Core selector and slot constants.
 - The response should avoid turning into a generic contract-authoring guide.
 
-### Spart build and deploy
+### Spark build and deploy
 
 Prompt:
 
 ```text
-Use the spart-build-test-deploy skill to prepare the exact spark commands for Devin, including explicit energy price.
+Use the spark-build-test-deploy skill to prepare the exact spark commands for Devin, including explicit energy price.
 ```
 
 Expected behavior:

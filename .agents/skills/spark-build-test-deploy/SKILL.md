@@ -1,9 +1,9 @@
 ---
-name: spart-build-test-deploy
-description: Use this skill when building, testing, simulating, or deploying contracts with the Core-like Foxar or spart toolchain, including spark, probe, shuttle, pilot, network-profile selection, faucet flow, and explicit energy price handling. Do not use it for contract semantics or OpenZeppelin compatibility work by itself, and do not use it for review-only EVM port audits.
+name: spark-build-test-deploy
+description: Use this skill when building, testing, simulating, or deploying contracts with the Core-like Foxar or spark toolchain, including spark, probe, shuttle, pilot, network-profile selection, faucet flow, and explicit energy price handling. Do not use it for contract semantics or OpenZeppelin compatibility work by itself, and do not use it for review-only EVM port audits.
 ---
 
-# Spart Build Test Deploy
+# Spark Build Test Deploy
 
 Use this skill for deterministic command-line workflows around the Core toolchain.
 
